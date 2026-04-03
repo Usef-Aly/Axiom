@@ -1,6 +1,3 @@
-<img width="1080" height="531" alt="axiom-preview" src="https://github.com/user-attachments/assets/c1df6a9b-4dea-478d-9a15-b2e0c3866b5e" />
-
-
 # Axiom
 
 **Axiom** is a modern, developer-focused platform designed to simulate a high-performance analytics and monitoring dashboard.
@@ -10,7 +7,8 @@ It delivers a clean, responsive, and production-level UI experience inspired by 
 
 ## Preview
 
-![Axiom Preview](./assets/axiom-readme-cover.png)
+<img width="1080" height="531" alt="axiom-preview" src="https://github.com/user-attachments/assets/c1df6a9b-4dea-478d-9a15-b2e0c3866b5e" />
+
 
 ---
 

@@ -45,47 +45,6 @@ This project demonstrates how a frontend-only system can simulate a powerful pro
 
 ---
 
-## Project Structure
-
-```
-src/
- ├── components/
- ├── pages/
- ├── store/
- ├── styles/
- └── utils/
-```
-
----
-
-## Getting Started
-
-Clone the repository:
-
-```
-git clone https://github.com/your-username/axiom.git
-```
-
-Install dependencies:
-
-```
-npm install
-```
-
-Run the development server:
-
-```
-npm run dev
-```
-
-Build for production:
-
-```
-npm run build
-```
-
----
-
 ## Purpose of the Project
 
 This project was built to:
